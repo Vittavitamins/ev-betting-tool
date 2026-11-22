@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-21T17:09:13.552275+00:00",
+    "last_updated": "2026-11-22T17:39:43.025291+00:00",
     "bets": [
         {
             "league": "Premier League",
@@ -42,19 +42,6 @@
         },
         {
             "league": "Bundesliga",
-            "home_team": "Hamburger SV",
-            "away_team": "Bayern Munich",
-            "commence_time": "2026-11-28T14:30:00Z",
-            "side": "away",
-            "line": -2,
-            "book": "draftkings",
-            "price": 2,
-            "p_hybrid": 0.5137,
-            "ev": 0.0273,
-            "units": "1 Unit (Standard Edge)"
-        },
-        {
-            "league": "Bundesliga",
             "home_team": "VfB Stuttgart",
             "away_team": "Eintracht Frankfurt",
             "commence_time": "2026-11-28T17:30:00Z",
@@ -81,19 +68,6 @@
         },
         {
             "league": "Serie A",
-            "home_team": "AC Milan",
-            "away_team": "Frosinone",
-            "commence_time": "2026-11-22T17:00:00Z",
-            "side": "away",
-            "line": 1,
-            "book": "draftkings",
-            "price": 2,
-            "p_hybrid": 0.5112,
-            "ev": 0.0224,
-            "units": "1 Unit (Standard Edge)"
-        },
-        {
-            "league": "Serie A",
             "home_team": "Venezia",
             "away_team": "Bologna",
             "commence_time": "2026-11-27T19:45:00Z",
@@ -113,10 +87,10 @@
             "side": "away",
             "line": -0.25,
             "book": "draftkings",
-            "price": 1.8,
-            "p_hybrid": 0.5797,
-            "ev": 0.0434,
-            "units": "2 Units (Moderate Edge)"
+            "price": 1.769,
+            "p_hybrid": 0.5815,
+            "ev": 0.0286,
+            "units": "1 Unit (Standard Edge)"
         }
     ]
 }
