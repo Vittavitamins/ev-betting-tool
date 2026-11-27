@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-26T19:27:47.922214+00:00",
+    "last_updated": "2026-11-27T19:23:40.551036+00:00",
     "bets": [
         {
             "league": "Premier League",
@@ -9,10 +9,10 @@
             "side": "away",
             "line": 0.5,
             "book": "draftkings",
-            "price": 1.909,
-            "p_hybrid": 0.5609,
-            "ev": 0.0707,
-            "units": "3 Units (High Edge)"
+            "price": 1.87,
+            "p_hybrid": 0.5511,
+            "ev": 0.0305,
+            "units": "1 Unit (Standard Edge)"
         },
         {
             "league": "Premier League",
@@ -75,9 +75,9 @@
             "line": 0.75,
             "book": "draftkings",
             "price": 1.952,
-            "p_hybrid": 0.5439,
-            "ev": 0.0616,
-            "units": "3 Units (High Edge)"
+            "p_hybrid": 0.5239,
+            "ev": 0.0227,
+            "units": "1 Unit (Standard Edge)"
         },
         {
             "league": "Bundesliga",
@@ -94,6 +94,19 @@
         },
         {
             "league": "Bundesliga",
+            "home_team": "SC Freiburg",
+            "away_team": "TSG Hoffenheim",
+            "commence_time": "2026-12-05T14:30:00Z",
+            "side": "home",
+            "line": -0.25,
+            "book": "draftkings",
+            "price": 1.833,
+            "p_hybrid": 0.5654,
+            "ev": 0.0363,
+            "units": "1 Unit (Standard Edge)"
+        },
+        {
+            "league": "Bundesliga",
             "home_team": "Eintracht Frankfurt",
             "away_team": "Werder Bremen",
             "commence_time": "2026-12-05T17:30:00Z",
@@ -104,6 +117,19 @@
             "p_hybrid": 0.565,
             "ev": 0.1029,
             "units": "3 Units (High Edge)"
+        },
+        {
+            "league": "Serie A",
+            "home_team": "Frosinone",
+            "away_team": "Inter Milan",
+            "commence_time": "2026-12-05T17:00:00Z",
+            "side": "home",
+            "line": 1.25,
+            "book": "draftkings",
+            "price": 1.952,
+            "p_hybrid": 0.5236,
+            "ev": 0.0221,
+            "units": "1 Unit (Standard Edge)"
         },
         {
             "league": "Serie A",
