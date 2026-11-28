@@ -1,19 +1,6 @@
 {
-    "last_updated": "2026-11-27T19:23:40.551036+00:00",
+    "last_updated": "2026-11-28T17:59:01.776105+00:00",
     "bets": [
-        {
-            "league": "Premier League",
-            "home_team": "Crystal Palace",
-            "away_team": "Hull City",
-            "commence_time": "2026-11-29T14:05:00Z",
-            "side": "away",
-            "line": 0.5,
-            "book": "draftkings",
-            "price": 1.87,
-            "p_hybrid": 0.5511,
-            "ev": 0.0305,
-            "units": "1 Unit (Standard Edge)"
-        },
         {
             "league": "Premier League",
             "home_team": "Hull City",
@@ -49,8 +36,8 @@
             "line": 1.5,
             "book": "draftkings",
             "price": 1.8,
-            "p_hybrid": 0.6157,
-            "ev": 0.1082,
+            "p_hybrid": 0.6175,
+            "ev": 0.1115,
             "units": "3 Units (High Edge)"
         },
         {
@@ -68,32 +55,6 @@
         },
         {
             "league": "Bundesliga",
-            "home_team": "TSG Hoffenheim",
-            "away_team": "Augsburg",
-            "commence_time": "2026-11-29T16:30:00Z",
-            "side": "away",
-            "line": 0.75,
-            "book": "draftkings",
-            "price": 1.952,
-            "p_hybrid": 0.5239,
-            "ev": 0.0227,
-            "units": "1 Unit (Standard Edge)"
-        },
-        {
-            "league": "Bundesliga",
-            "home_team": "Bayern Munich",
-            "away_team": "SC Paderborn",
-            "commence_time": "2026-12-04T19:30:00Z",
-            "side": "away",
-            "line": 3,
-            "book": "draftkings",
-            "price": 1.8,
-            "p_hybrid": 0.5947,
-            "ev": 0.0704,
-            "units": "3 Units (High Edge)"
-        },
-        {
-            "league": "Bundesliga",
             "home_team": "SC Freiburg",
             "away_team": "TSG Hoffenheim",
             "commence_time": "2026-12-05T14:30:00Z",
@@ -101,8 +62,8 @@
             "line": -0.25,
             "book": "draftkings",
             "price": 1.833,
-            "p_hybrid": 0.5654,
-            "ev": 0.0363,
+            "p_hybrid": 0.5636,
+            "ev": 0.033,
             "units": "1 Unit (Standard Edge)"
         },
         {
@@ -114,8 +75,8 @@
             "line": 0.25,
             "book": "draftkings",
             "price": 1.952,
-            "p_hybrid": 0.565,
-            "ev": 0.1029,
+            "p_hybrid": 0.5678,
+            "ev": 0.1083,
             "units": "3 Units (High Edge)"
         },
         {
@@ -153,8 +114,8 @@
             "line": 0.25,
             "book": "draftkings",
             "price": 1.909,
-            "p_hybrid": 0.5466,
-            "ev": 0.0435,
+            "p_hybrid": 0.5484,
+            "ev": 0.047,
             "units": "2 Units (Moderate Edge)"
         },
         {
