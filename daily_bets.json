@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-30T23:10:19.102108+00:00",
+    "last_updated": "2026-12-02T07:36:59.031805+00:00",
     "bets": [
         {
             "league": "Premier League",
@@ -10,22 +10,9 @@
             "line": 1.25,
             "book": "draftkings",
             "price": 1.909,
-            "p_hybrid": 0.56,
-            "ev": 0.0691,
-            "units": "3 Units (High Edge)"
-        },
-        {
-            "league": "Premier League",
-            "home_team": "Manchester United",
-            "away_team": "Coventry City",
-            "commence_time": "2026-12-05T15:00:00Z",
-            "side": "away",
-            "line": 1.25,
-            "book": "draftkings",
-            "price": 1.769,
-            "p_hybrid": 0.5824,
-            "ev": 0.0303,
-            "units": "1 Unit (Standard Edge)"
+            "p_hybrid": 0.5473,
+            "ev": 0.0447,
+            "units": "2 Units (Moderate Edge)"
         },
         {
             "league": "Premier League",
@@ -35,9 +22,9 @@
             "side": "away",
             "line": 0,
             "book": "draftkings",
-            "price": 1.714,
-            "p_hybrid": 0.6221,
-            "ev": 0.0663,
+            "price": 1.741,
+            "p_hybrid": 0.6111,
+            "ev": 0.064,
             "units": "3 Units (High Edge)"
         },
         {
@@ -48,22 +35,9 @@
             "side": "home",
             "line": 0.5,
             "book": "draftkings",
-            "price": 1.833,
-            "p_hybrid": 0.5753,
-            "ev": 0.0544,
-            "units": "2 Units (Moderate Edge)"
-        },
-        {
-            "league": "La Liga",
-            "home_team": "Barcelona",
-            "away_team": "Atl\u00e9tico Madrid",
-            "commence_time": "2026-12-02T20:30:00Z",
-            "side": "away",
-            "line": 1.5,
-            "book": "draftkings",
             "price": 1.8,
-            "p_hybrid": 0.5744,
-            "ev": 0.0339,
+            "p_hybrid": 0.5683,
+            "ev": 0.023,
             "units": "1 Unit (Standard Edge)"
         },
         {
@@ -72,11 +46,11 @@
             "away_team": "Celta Vigo",
             "commence_time": "2026-12-05T20:00:00Z",
             "side": "away",
-            "line": 2.75,
+            "line": 2.5,
             "book": "draftkings",
-            "price": 1.769,
-            "p_hybrid": 0.6306,
-            "ev": 0.1156,
+            "price": 1.87,
+            "p_hybrid": 0.5953,
+            "ev": 0.1132,
             "units": "3 Units (High Edge)"
         },
         {
@@ -85,24 +59,11 @@
             "away_team": "SC Paderborn",
             "commence_time": "2026-12-04T19:30:00Z",
             "side": "away",
-            "line": 2,
+            "line": 2.25,
             "book": "draftkings",
             "price": 1.952,
-            "p_hybrid": 0.54,
-            "ev": 0.054,
-            "units": "2 Units (Moderate Edge)"
-        },
-        {
-            "league": "Bundesliga",
-            "home_team": "SC Freiburg",
-            "away_team": "TSG Hoffenheim",
-            "commence_time": "2026-12-05T14:30:00Z",
-            "side": "home",
-            "line": -0.5,
-            "book": "draftkings",
-            "price": 1.833,
-            "p_hybrid": 0.5724,
-            "ev": 0.0492,
+            "p_hybrid": 0.5368,
+            "ev": 0.0479,
             "units": "2 Units (Moderate Edge)"
         },
         {
@@ -114,8 +75,8 @@
             "line": 0.25,
             "book": "draftkings",
             "price": 1.952,
-            "p_hybrid": 0.5603,
-            "ev": 0.0936,
+            "p_hybrid": 0.553,
+            "ev": 0.0794,
             "units": "3 Units (High Edge)"
         },
         {
@@ -165,23 +126,10 @@
             "side": "home",
             "line": -0.5,
             "book": "draftkings",
-            "price": 2,
-            "p_hybrid": 0.566,
-            "ev": 0.1319,
+            "price": 1.952,
+            "p_hybrid": 0.5637,
+            "ev": 0.1004,
             "units": "3 Units (High Edge)"
-        },
-        {
-            "league": "Serie A",
-            "home_team": "Venezia",
-            "away_team": "Sassuolo",
-            "commence_time": "2026-12-07T17:30:00Z",
-            "side": "away",
-            "line": 0.25,
-            "book": "draftkings",
-            "price": 1.833,
-            "p_hybrid": 0.5571,
-            "ev": 0.0212,
-            "units": "1 Unit (Standard Edge)"
         },
         {
             "league": "Serie A",
@@ -191,10 +139,10 @@
             "side": "away",
             "line": 0.75,
             "book": "draftkings",
-            "price": 2,
-            "p_hybrid": 0.5389,
-            "ev": 0.0777,
-            "units": "3 Units (High Edge)"
+            "price": 1.952,
+            "p_hybrid": 0.5401,
+            "ev": 0.0543,
+            "units": "2 Units (Moderate Edge)"
         },
         {
             "league": "Serie A",
@@ -205,8 +153,8 @@
             "line": -0.25,
             "book": "draftkings",
             "price": 1.909,
-            "p_hybrid": 0.5639,
-            "ev": 0.0766,
+            "p_hybrid": 0.5625,
+            "ev": 0.0738,
             "units": "3 Units (High Edge)"
         },
         {
@@ -217,9 +165,9 @@
             "side": "away",
             "line": 0.25,
             "book": "draftkings",
-            "price": 1.833,
-            "p_hybrid": 0.5654,
-            "ev": 0.0363,
+            "price": 1.769,
+            "p_hybrid": 0.5786,
+            "ev": 0.0236,
             "units": "1 Unit (Standard Edge)"
         }
     ]
