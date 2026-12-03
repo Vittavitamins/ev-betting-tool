@@ -1,18 +1,18 @@
 {
-    "last_updated": "2026-12-02T07:36:59.031805+00:00",
+    "last_updated": "2026-12-03T12:20:09.839474+00:00",
     "bets": [
         {
             "league": "Premier League",
-            "home_team": "Bournemouth",
-            "away_team": "Hull City",
+            "home_team": "Manchester United",
+            "away_team": "Coventry City",
             "commence_time": "2026-12-05T15:00:00Z",
             "side": "away",
-            "line": 1.25,
+            "line": 1,
             "book": "draftkings",
-            "price": 1.909,
-            "p_hybrid": 0.5473,
-            "ev": 0.0447,
-            "units": "2 Units (Moderate Edge)"
+            "price": 1.952,
+            "p_hybrid": 0.5316,
+            "ev": 0.0377,
+            "units": "1 Unit (Standard Edge)"
         },
         {
             "league": "Premier League",
@@ -23,22 +23,35 @@
             "line": 0,
             "book": "draftkings",
             "price": 1.741,
-            "p_hybrid": 0.6111,
-            "ev": 0.064,
-            "units": "3 Units (High Edge)"
+            "p_hybrid": 0.5882,
+            "ev": 0.0241,
+            "units": "1 Unit (Standard Edge)"
         },
         {
             "league": "Premier League",
-            "home_team": "Brentford",
-            "away_team": "Manchester City",
-            "commence_time": "2026-12-05T20:00:00Z",
-            "side": "home",
-            "line": 0.5,
+            "home_team": "Fulham",
+            "away_team": "Brentford",
+            "commence_time": "2026-12-12T15:00:00Z",
+            "side": "away",
+            "line": 0,
             "book": "draftkings",
-            "price": 1.8,
-            "p_hybrid": 0.5683,
-            "ev": 0.023,
-            "units": "1 Unit (Standard Edge)"
+            "price": 1.833,
+            "p_hybrid": 0.5709,
+            "ev": 0.0465,
+            "units": "2 Units (Moderate Edge)"
+        },
+        {
+            "league": "Premier League",
+            "home_team": "Hull City",
+            "away_team": "Tottenham Hotspur",
+            "commence_time": "2026-12-14T20:00:00Z",
+            "side": "home",
+            "line": 0.75,
+            "book": "draftkings",
+            "price": 1.952,
+            "p_hybrid": 0.5336,
+            "ev": 0.0416,
+            "units": "2 Units (Moderate Edge)"
         },
         {
             "league": "La Liga",
@@ -48,22 +61,9 @@
             "side": "away",
             "line": 2.5,
             "book": "draftkings",
-            "price": 1.87,
-            "p_hybrid": 0.5953,
-            "ev": 0.1132,
-            "units": "3 Units (High Edge)"
-        },
-        {
-            "league": "Bundesliga",
-            "home_team": "Bayern Munich",
-            "away_team": "SC Paderborn",
-            "commence_time": "2026-12-04T19:30:00Z",
-            "side": "away",
-            "line": 2.25,
-            "book": "draftkings",
-            "price": 1.952,
-            "p_hybrid": 0.5368,
-            "ev": 0.0479,
+            "price": 1.769,
+            "p_hybrid": 0.5965,
+            "ev": 0.0552,
             "units": "2 Units (Moderate Edge)"
         },
         {
@@ -72,12 +72,12 @@
             "away_team": "Werder Bremen",
             "commence_time": "2026-12-05T17:30:00Z",
             "side": "away",
-            "line": 0.25,
+            "line": 0.5,
             "book": "draftkings",
-            "price": 1.952,
-            "p_hybrid": 0.553,
-            "ev": 0.0794,
-            "units": "3 Units (High Edge)"
+            "price": 1.8,
+            "p_hybrid": 0.5733,
+            "ev": 0.032,
+            "units": "1 Unit (Standard Edge)"
         },
         {
             "league": "Bundesliga",
@@ -113,9 +113,9 @@
             "side": "away",
             "line": -1.25,
             "book": "draftkings",
-            "price": 1.952,
-            "p_hybrid": 0.5308,
-            "ev": 0.0361,
+            "price": 1.909,
+            "p_hybrid": 0.5371,
+            "ev": 0.0254,
             "units": "1 Unit (Standard Edge)"
         },
         {
@@ -127,8 +127,8 @@
             "line": -0.5,
             "book": "draftkings",
             "price": 1.952,
-            "p_hybrid": 0.5637,
-            "ev": 0.1004,
+            "p_hybrid": 0.5482,
+            "ev": 0.07,
             "units": "3 Units (High Edge)"
         },
         {
@@ -140,8 +140,8 @@
             "line": 0.75,
             "book": "draftkings",
             "price": 1.952,
-            "p_hybrid": 0.5401,
-            "ev": 0.0543,
+            "p_hybrid": 0.5428,
+            "ev": 0.0595,
             "units": "2 Units (Moderate Edge)"
         },
         {
@@ -165,9 +165,9 @@
             "side": "away",
             "line": 0.25,
             "book": "draftkings",
-            "price": 1.769,
-            "p_hybrid": 0.5786,
-            "ev": 0.0236,
+            "price": 1.833,
+            "p_hybrid": 0.5642,
+            "ev": 0.0341,
             "units": "1 Unit (Standard Edge)"
         }
     ]
