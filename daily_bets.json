@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-05T18:40:32.167981+00:00",
+    "last_updated": "2026-12-06T18:35:49.221722+00:00",
     "bets": [
         {
             "league": "Premier League",
@@ -9,10 +9,10 @@
             "side": "away",
             "line": 0,
             "book": "draftkings",
-            "price": 1.833,
-            "p_hybrid": 0.5697,
-            "ev": 0.0443,
-            "units": "2 Units (Moderate Edge)"
+            "price": 1.714,
+            "p_hybrid": 0.5969,
+            "ev": 0.0231,
+            "units": "1 Unit (Standard Edge)"
         },
         {
             "league": "Bundesliga",
@@ -35,9 +35,9 @@
             "side": "away",
             "line": 1.5,
             "book": "draftkings",
-            "price": 1.909,
-            "p_hybrid": 0.561,
-            "ev": 0.0709,
+            "price": 1.87,
+            "p_hybrid": 0.5673,
+            "ev": 0.0609,
             "units": "3 Units (High Edge)"
         },
         {
@@ -49,21 +49,8 @@
             "line": -1.25,
             "book": "draftkings",
             "price": 1.952,
-            "p_hybrid": 0.5308,
-            "ev": 0.0361,
-            "units": "1 Unit (Standard Edge)"
-        },
-        {
-            "league": "Serie A",
-            "home_team": "Fiorentina",
-            "away_team": "Cagliari",
-            "commence_time": "2026-12-07T19:45:00Z",
-            "side": "away",
-            "line": 0.75,
-            "book": "draftkings",
-            "price": 2,
-            "p_hybrid": 0.5291,
-            "ev": 0.0582,
+            "p_hybrid": 0.5362,
+            "ev": 0.0467,
             "units": "2 Units (Moderate Edge)"
         },
         {
@@ -74,9 +61,9 @@
             "side": "away",
             "line": -0.25,
             "book": "draftkings",
-            "price": 1.952,
+            "price": 1.909,
             "p_hybrid": 0.5625,
-            "ev": 0.098,
+            "ev": 0.0738,
             "units": "3 Units (High Edge)"
         },
         {
