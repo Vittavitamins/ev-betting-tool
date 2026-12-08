@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-06T18:35:49.221722+00:00",
+    "last_updated": "2026-12-08T21:49:20.109603+00:00",
     "bets": [
         {
             "league": "Premier League",
@@ -7,12 +7,25 @@
             "away_team": "Brentford",
             "commence_time": "2026-12-12T15:00:00Z",
             "side": "away",
-            "line": 0,
+            "line": -0.25,
             "book": "draftkings",
-            "price": 1.714,
-            "p_hybrid": 0.5969,
-            "ev": 0.0231,
+            "price": 1.909,
+            "p_hybrid": 0.5423,
+            "ev": 0.0352,
             "units": "1 Unit (Standard Edge)"
+        },
+        {
+            "league": "Premier League",
+            "home_team": "Manchester City",
+            "away_team": "Hull City",
+            "commence_time": "2026-12-19T15:00:00Z",
+            "side": "away",
+            "line": 2,
+            "book": "draftkings",
+            "price": 1.87,
+            "p_hybrid": 0.5865,
+            "ev": 0.0967,
+            "units": "3 Units (High Edge)"
         },
         {
             "league": "Bundesliga",
@@ -20,12 +33,12 @@
             "away_team": "Augsburg",
             "commence_time": "2026-12-12T14:30:00Z",
             "side": "away",
-            "line": 1.25,
-            "book": "draftkings",
-            "price": 1.87,
-            "p_hybrid": 0.5536,
-            "ev": 0.0353,
-            "units": "1 Unit (Standard Edge)"
+            "line": 1.5,
+            "book": "fanduel",
+            "price": 1.641,
+            "p_hybrid": 0.6376,
+            "ev": 0.0463,
+            "units": "2 Units (Moderate Edge)"
         },
         {
             "league": "Bundesliga",
@@ -34,11 +47,11 @@
             "commence_time": "2026-12-12T14:30:00Z",
             "side": "away",
             "line": 1.5,
-            "book": "draftkings",
-            "price": 1.87,
-            "p_hybrid": 0.5673,
-            "ev": 0.0609,
-            "units": "3 Units (High Edge)"
+            "book": "fanduel",
+            "price": 1.833,
+            "p_hybrid": 0.5742,
+            "ev": 0.0525,
+            "units": "2 Units (Moderate Edge)"
         },
         {
             "league": "Bundesliga",
@@ -46,12 +59,12 @@
             "away_team": "Bayern Munich",
             "commence_time": "2026-12-13T16:30:00Z",
             "side": "away",
-            "line": -1.25,
+            "line": -1,
             "book": "draftkings",
-            "price": 1.952,
-            "p_hybrid": 0.5362,
-            "ev": 0.0467,
-            "units": "2 Units (Moderate Edge)"
+            "price": 2,
+            "p_hybrid": 0.5413,
+            "ev": 0.0826,
+            "units": "3 Units (High Edge)"
         },
         {
             "league": "Serie A",
@@ -61,23 +74,36 @@
             "side": "away",
             "line": -0.25,
             "book": "draftkings",
-            "price": 1.909,
-            "p_hybrid": 0.5625,
-            "ev": 0.0738,
+            "price": 1.87,
+            "p_hybrid": 0.5698,
+            "ev": 0.0655,
             "units": "3 Units (High Edge)"
         },
         {
             "league": "Serie A",
-            "home_team": "Napoli",
-            "away_team": "AC Milan",
-            "commence_time": "2026-12-13T19:45:00Z",
+            "home_team": "Como",
+            "away_team": "Bologna",
+            "commence_time": "2026-12-12T19:45:00Z",
             "side": "away",
-            "line": 0.25,
-            "book": "draftkings",
-            "price": 1.833,
-            "p_hybrid": 0.5642,
-            "ev": 0.0341,
+            "line": 1.5,
+            "book": "fanduel",
+            "price": 1.465,
+            "p_hybrid": 0.6993,
+            "ev": 0.0245,
             "units": "1 Unit (Standard Edge)"
+        },
+        {
+            "league": "Serie A",
+            "home_team": "Frosinone",
+            "away_team": "Lazio",
+            "commence_time": "2026-12-18T17:30:00Z",
+            "side": "away",
+            "line": -0.25,
+            "book": "draftkings",
+            "price": 2,
+            "p_hybrid": 0.5301,
+            "ev": 0.0603,
+            "units": "3 Units (High Edge)"
         }
     ]
 }
